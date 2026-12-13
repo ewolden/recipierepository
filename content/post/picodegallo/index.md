@@ -3,53 +3,74 @@ author = "Eivind Halmøy Wolden"
 title = "Pico de Gallo"
 technical_title = "picodegallo"
 date = "2025-04-07"
-description = "A classic Mexican dip made from fresh tomatoes, onion, cilantro, jalapeño, and lime."
+description = "Mexican fresh salsa of tomatoes, onion, cilantro, jalapeño and lime."
 tags = [
-    "Mexican",
-    "dip",
+    "mexican",
     "salsa",
+    "dip",
+    "tomato",
     "vegan",
-    "fresh",
-    "appetizer"
 ]
 categories = [
-    "Sides",
-    "Appetizers"
+    "Appetizer",
+    "Side",
 ]
 image = "image.jpg"
 prepTime = "15 minutes"
-cookTime = "0 minutes"
+cookTime = ""
+chillTime = ""
+restTime = "15 minutes"
 recipeYield = "8 servings"
 ingredients = [
     "cilantro",
     "jalapeño",
     "lime juice",
-    "onion",
     "salt",
-    "tomatoes"
+    "tomatoes",
+    "white onion",
 ]
 +++
 
 ## Pico de Gallo
+
 ### Ingredients for Pico de Gallo
+
 Ingredient | Quantity | How
 ---|---|---
 White onion | 1 cup | finely chopped
 Jalapeño | 1 medium | finely chopped, ribs and seeds removed
-Lime juice | ¼ cup | freshly squeezed
-Salt | ¾ tsp | fine, adjust to taste
+Lime juice | 1/4 cup | freshly squeezed
+Salt | 3/4 tsp | plus more to taste
 Tomatoes | 680 g | chopped (about 8 small or 4 large)
-Fresh cilantro | ½ cup | finely chopped
+Fresh cilantro | 1/2 cup | finely chopped
 
 ### Method for Pico de Gallo
+
 #### Step 1
-In a medium bowl, combine **1 cup finely chopped onion**, **1 finely chopped jalapeño**, **¼ cup lime juice**, and **¾ tsp salt**. Let marinate about 5 minutes.
+In a medium bowl, combine **1 cup finely chopped white onion**, **1 finely chopped jalapeño**, **1/4 cup lime juice** and **3/4 tsp salt**. Let marinate for about 5 minutes.
 
 #### Step 2
-Stir in **680 g chopped tomatoes** and **½ cup chopped cilantro**. Taste and adjust with additional salt if desired.
+Stir in **680 g chopped tomatoes** and **1/2 cup chopped cilantro**. Season with more **salt** to taste.
 
 #### Step 3
-Rest mixture for at least 15 minutes in the refrigerator before serving.
+Let rest in the refrigerator for at least 15 minutes before serving.
 
-## Notes:
-Store in an airtight container in the refrigerator for up to 4 days. Serve with a slotted spoon or fork to reduce excess liquid.
+## Notes
+
+Store in an airtight container in the refrigerator for up to 4 days. Serve with a slotted spoon or fork to leave excess liquid behind.
+
+## At a glance
+
+{{< recipe-flow >}}
+ingredients:
+  - 1 cup white onion, finely chopped
+  - 1 jalapeño, finely chopped
+  - 1/4 cup lime juice
+  - 3/4 tsp salt
+  - 680 g tomatoes, chopped
+  - 1/2 cup cilantro, finely chopped
+steps:
+  - [1, 4, "marinate 5 min"]
+  - [1, 6, "stir in"]
+  - [1, 6, "chill 15 min"]
+{{< /recipe-flow >}}

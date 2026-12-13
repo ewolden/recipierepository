@@ -2,54 +2,82 @@
 author = "Eivind Halmøy Wolden"
 title = "Creamy Mushroom Sauce"
 date = "2023-04-03"
-description = "Creamy mushrooms as a side dish/sauce"
+description = "Wild and button mushrooms in a creamy thyme sauce, served as a side or sauce."
 tags = [
-    "wild mushrooms",
+    "mushroom",
+    "wild-mushrooms",
     "chanterelles",
-    "side",
+    "cream",
+    "vegetarian",
 ]
 categories = [
-    "side"
+    "Side",
+    "Sauce",
 ]
-image = ""
-prepTime = "15 min"
-cookTime = "15 min"
-recipeYield = ""
+image = "image.jpg"
+prepTime = "15 minutes"
+cookTime = "15 minutes"
+chillTime = ""
+restTime = ""
+recipeYield = "4 servings"
 ingredients = [
-    "Wild mushroom",
-    "Champignon",
-    "Onion",
-    "Butter",
-    "Cream",
-    "Thyme",
-    "Soy Sauce",
+    "butter",
+    "button mushrooms",
+    "cream",
+    "onion",
+    "pepper",
+    "salt",
+    "soy sauce",
+    "thyme",
+    "wild mushrooms",
 ]
 +++
 
 ## Creamy Mushroom Sauce
-### Ingredients for creamy mushroom sauce
+
+### Ingredients for Creamy Mushroom Sauce
+
 Ingredient | Quantity | How
 ---|---|---
-Wild mushrooms      | 300 g        | in chunks
-Champignon          | 200 g        | in chunks
-Onion               | 1            | finley chopped
-Butter              | 2 tbsp       | 
-Fresh thyme         | 1 sprig      | finley chopped
-Cream (12%)         | 1            | 
-Soy Sauce           | to taste     | 
+Butter | 2 tbsp |
+Wild mushrooms | 300 g | cleaned, in chunks
+Button mushrooms | 200 g | cleaned, in chunks
+Onion | 1 | finely chopped
+Fresh thyme | 1 sprig | finely chopped
+Cream (12%) | 3 dl |
+Soy sauce | to taste |
+Salt | to taste |
+Pepper | to taste |
 
-### Method for beef bourguignon
+### Method for Creamy Mushroom Sauce
+
 #### Step 1
-Clean **300 g wild mushrooms** and **200 g champignon** and cut in chunks. Finely chop **1 onion**. 
+Melt **2 tbsp butter** in a skillet over high heat until lightly browned.
 
 #### Step 2
-In a skillet, melt **2 tbsp butter** at high heat until lightly browned.
+Add **300 g wild mushrooms** and **200 g button mushrooms**, cleaned and cut into chunks. Cook over high heat for 3 minutes. Add **1 finely chopped onion** and cook until golden.
 
 #### Step 3
-Add **500 g mushrooms** to skillet and cook at high heat for 3 mins. Add finely chopped **onion**. Cook until golden.
+Add **1 sprig finely chopped thyme** and **3 dl cream**. Reduce the heat to medium.
 
 #### Step 4
-Add finely chopped **sprig of thyme** and **300 ml cream** and reduce heat to medium.
+Boil for a few minutes until thickened. Season with **soy sauce**, **salt** and **pepper**.
 
-#### Step 5
-Let boil for a few minutes until thickened. Add **soy sauce**, **salt**, and **pepper** to taste.
+## At a glance
+
+{{< recipe-flow >}}
+ingredients:
+  - 2 tbsp butter
+  - 300 g wild mushrooms, in chunks
+  - 200 g button mushrooms, in chunks
+  - 1 onion, finely chopped
+  - 1 sprig thyme, finely chopped
+  - 3 dl cream (12%)
+  - soy sauce, salt, pepper
+steps:
+  - [1, 1, "brown"]
+  - [1, 3, "fry 3 min"]
+  - [1, 4, "cook until golden"]
+  - [1, 6, "boil until thick"]
+  - [1, 7, "season"]
+{{< /recipe-flow >}}

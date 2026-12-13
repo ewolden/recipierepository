@@ -2,128 +2,187 @@
 author = "Eivind Halmøy Wolden"
 title = "Lasagna"
 date = "2023-01-02"
-description = "Lasagna recipe"
+description = "Beef and prosciutto lasagna with a slow-cooked tomato sauce and white sauce."
 tags = [
-    "lasagna",
-    "mealprep",
-    "hearty",
-    "sundaydinner",
+    "beef",
+    "pasta",
+    "italian",
+    "meal-prep",
+    "comfort-food",
 ]
 categories = [
-    "dinner"
+    "Dinner",
 ]
-image = ""
+image = "image.jpg"
 prepTime = "2 hours"
 cookTime = "3 hours"
-recipeYield = ""
+chillTime = ""
+restTime = ""
+recipeYield = "6-8 servings"
 ingredients = [
-    "750g beef mince",
-    "90g prosciutto",
-    "100g butter",
-    "125g mozzarella",
-    "100g plain flour",
-    "3 onions",
-    "2 carrots",
-    "2 celery sticks",
-    "2 garlic cloves",
-    "1 L whole milk",
-    "300g lasagna sheets",
-    "4 bay leafs",
-    "3 cloves",
-    "100ml beef stock",
+    "bay leaves",
+    "beef mince",
+    "beef stock",
+    "butter",
+    "carrots",
+    "celery sticks",
+    "chopped tomatoes",
+    "cloves",
+    "garlic",
+    "lasagna sheets",
+    "mozzarella",
     "nutmeg",
-    "4 cans chopped tomatoes",
     "olive oil",
+    "onions",
+    "pepper",
+    "plain flour",
+    "prosciutto",
+    "salt",
     "sugar",
+    "water",
+    "whole milk",
 ]
 +++
 
-## Tomato Sauce
-This sauce is perfect for freezing for pasta, so make lots.
+## Lasagna
+
 ### Ingredients for tomato sauce
+
 Ingredient | Quantity | How
 ---|---|---
-Olive Oil   | 4 tbsp   |
-Onion       | 2        | Finley chopped
-Carrots     | 2        | Finley chopped
-Celery Sticks | 2       | Finley chopped
-Garlic        | 2 cloves | Crushed
-Bay Leaves    | 2        |
-Sugar         | 1 tsp    |
-Cans Chopped Tomato | 4 x 400g |
+Olive oil | 4 tbsp |
+Onions | 2 | finely chopped
+Carrots | 2 | finely chopped
+Celery sticks | 2 | finely chopped
+Garlic | 2 cloves | crushed
+Bay leaves | 2 |
+Sugar | 1 tsp |
+Salt | to taste |
+Chopped tomatoes | 4 cans (400 g each) |
+Water | 150 ml |
 
 ### Method for tomato sauce
+
 #### Step 1
-Peel and chop all vegetables
+Peel and finely chop **2 onions**, **2 carrots** and **2 celery sticks**. Crush **2 garlic cloves**.
 
 #### Step 2
-Heat **4 tbsp olive oil** in a pan and add **vegetables** and **2 bay leaf**. Stir in the sugar with some salt. Cook for 10-15 mins until vegetables are tender.
+Heat **4 tbsp olive oil** in a pan. Add the vegetables and **2 bay leaves**. Stir in **1 tsp sugar** and some **salt**. Cook for 10-15 minutes until the vegetables are tender.
 
 #### Step 3
-Stir in **4 cans of Chopped Tomatoes** and **150 ml water**. Let simmer gently for 30 mins or until sauce has reduced by two-thirds and is very thick. (Will take longer if the recipe quantity has been increased). Stir occasionally, especially towards the end.
+Stir in **4 cans (400 g each) chopped tomatoes** and **150 ml water**. Simmer gently for 30 minutes, until the sauce has reduced by two-thirds and is very thick. Stir occasionally, especially towards the end.
 
-
-
-## White Sauce
 ### Ingredients for white sauce
+
 Ingredient | Quantity | How
 ---|---|---
-Whole milk | 1L |
+Whole milk | 1 l |
 Onion | 1 | halved
-Bay Leaf | 2 | 
-Clove | 3 | 
-Butter | 100g | 
-Plain flour | 100g | 
+Bay leaves | 2 |
+Cloves | 3 |
+Butter | 100 g |
+Plain flour | 100 g |
+Salt | to taste |
+Pepper | to taste |
 
 ### Method for white sauce
-#### Step 1
-Bring **1L milk** to the boil in a small saucepan with the **onion**, **2 bay leafs** and **3 cloves**. Turn off the heat and leave to infuse for 20 mins.
-
-#### Step 2
-Melt **100g butter** in another saucepan and add **100g plain flour**, stir continuously until a you have a roux. Continue cooking for 2 mins.
-
-#### Step 3
-Remove onion, bay leaf and cloves from the milk and discard them. Add the infused milk to the roux gradually while stirring. Cook for 5-10 mins until the sauce has thickened, stirring continuously. Seasons to taste.
-
-## Lasagna
-### Ingredients for lasagna
-Ingredient | Quantity | How
----|---|---
-Olive oil | 2 tbsp |
-Beef mince | 750 g | 
-Prosciutto | 90 g | sliced
-Tomato sauce | | 
-Beef stock | 200 ml |
-Nutmeg | Half | Grated
-Lasagna sheets | 300g |
-White sauce | | 
-Mozzarella | 125 g | Grated
-
-### Method for lasagna
-#### Step 1
-Heat **2 tbsp of olive oil** in a frying pan and cook **750g beef mince** in two batches until browned.
-
-#### Step 2
-Add **90g sliced prosciutto** to meat and stir through the meat mixture.
-
-#### Step 3
-Add half the **tomato sauce** and **200 ml beef stock**. Add **grated nutmeg** and season.
 
 #### Step 4
-Bring to a boil and let simmer for 30 mins until the sauce looks rich.
+Bring **1 l whole milk** to the boil in a small saucepan with **1 halved onion**, **2 bay leaves** and **3 cloves**. Turn off the heat and leave to infuse for 20 minutes.
 
 #### Step 5
-Heat oven to 180C and lightly oil a ovenproof dish (30 cm x 20 cm).
+Melt **100 g butter** in another saucepan. Add **100 g plain flour** and stir continuously until you have a roux. Cook for 2 minutes.
 
 #### Step 6
-Spoon one third of the meat sauce into the dish, cover with **lasagna sheets**. Add one fifth of the white sauce.
+Remove and discard the onion, bay leaves and cloves from the milk. Gradually add the infused milk to the roux while stirring. Cook for 5-10 minutes, stirring continuously, until thickened. Season with **salt** and **pepper**.
+
+### Ingredients for lasagna
+
+Ingredient | Quantity | How
+---|---|---
+Olive oil | 2 tbsp, plus extra for the dish | divided
+Beef mince | 750 g |
+Prosciutto | 90 g | sliced
+Beef stock | 200 ml |
+Nutmeg | 1/2 | grated
+Salt | to taste |
+Pepper | to taste |
+Lasagna sheets | 300 g |
+Mozzarella | 125 g | grated
+
+### Method for lasagna
 
 #### Step 7
-Repeat until 3 layers of pasta and cover with the remaining white sauce.
+Heat **2 tbsp olive oil** in a frying pan. Brown **750 g beef mince** in two batches.
 
 #### Step 8
-Scatter **125g mozzarella** over the top.
+Add **90 g sliced prosciutto** and stir it through the meat.
 
+#### Step 9
+Add half of the tomato sauce and **200 ml beef stock**. Add **1/2 grated nutmeg** and season with **salt** and **pepper**.
 
-### Tips
-If freezing, don't cook the lasagna. Add 45 mins to cooking time when cooking from frozen.
+#### Step 10
+Bring to a boil and simmer for 30 minutes, until the sauce looks rich.
+
+#### Step 11
+Preheat the oven to 180°C. Lightly grease a 30x20 cm ovenproof dish with **olive oil**.
+
+#### Step 12
+Spoon one third of the meat sauce into the dish. Cover with **100 g lasagna sheets**. Spread over one fifth of the white sauce.
+
+#### Step 13
+Repeat twice with the remaining meat sauce and **200 g lasagna sheets**, so you have 3 layers of pasta. Cover with the remaining white sauce.
+
+#### Step 14
+Scatter **125 g grated mozzarella** over the top.
+
+#### Step 15
+Bake at 180°C for 45-60 minutes, until golden and bubbling.
+
+## Notes
+
+The tomato sauce freezes well for pasta, so make lots. A larger batch takes longer to reduce. Only half of it is used in the lasagna.
+
+To freeze the lasagna, assemble it but do not bake it. Add 45 minutes to the baking time when baking from frozen.
+
+## At a glance
+
+{{< recipe-flow >}}
+before:
+  - Preheat the oven to 180°C, grease a 30x20 cm dish
+ingredients:
+  - 4 tbsp olive oil
+  - 2 onions, finely chopped
+  - 2 carrots, finely chopped
+  - 2 celery sticks, finely chopped
+  - 2 garlic cloves, crushed
+  - 2 bay leaves
+  - 1 tsp sugar, salt
+  - 4 cans (400 g each) chopped tomatoes
+  - 150 ml water
+  - 2 tbsp olive oil
+  - 750 g beef mince
+  - 90 g prosciutto, sliced
+  - 200 ml beef stock
+  - 1/2 nutmeg, grated; salt, pepper
+  - 1 l whole milk
+  - 1 onion, halved
+  - 2 bay leaves
+  - 3 cloves
+  - 100 g butter
+  - 100 g plain flour
+  - salt, pepper
+  - 300 g lasagna sheets
+  - 125 g mozzarella, grated
+steps:
+  - [1, 7, "cook 10-15 min"]
+  - [1, 9, "simmer 30 min"]
+  - [10, 11, "brown"]
+  - [10, 12, "stir in"]
+  - [1, 14, "add half, simmer 30 min"]
+  - [15, 18, "infuse 20 min"]
+  - [19, 20, "make roux"]
+  - [15, 21, "whisk, thicken"]
+  - [1, 22, "layer"]
+  - [1, 23, "bake 180°C, 45-60 min"]
+{{< /recipe-flow >}}

@@ -2,33 +2,37 @@
 author = "Eivind Halmøy Wolden"
 title = "Creamy Chicken Pasta"
 date = "2024-07-30"
-description = "A creamy pasta dish with chicken, bacon, and parmesan, perfect for a satisfying meal."
+description = "Tagliatelle with chicken and bacon in a creamy parmesan sauce."
 tags = [
-    "pasta",
     "chicken",
+    "bacon",
+    "pasta",
     "creamy",
-    "Italian"
+    "italian",
 ]
 categories = [
-    "Dinner"
+    "Dinner",
 ]
 image = "creamy-chicken-pasta.jpg"
-prepTime = "15 min"
-cookTime = "30 min"
-recipeYield = "4 portions"
+prepTime = "15 minutes"
+cookTime = "30 minutes"
+chillTime = ""
+restTime = ""
+recipeYield = "4 servings"
 ingredients = [
-    "Bacon or prosciutto, 150 g, cut into small pieces",
-    "Butter, 1 tbsp",
-    "Chicken breast or fillet, 3 pieces, halved horizontally",
-    "Garlic, 2 cloves, finely chopped",
-    "Olive oil, for frying",
-    "Parmesan, 1.5 dl + extra for serving",
-    "Parsley, 1 bunch, chopped",
-    "Salt and freshly ground pepper, to taste",
-    "Shallot, 1 medium, finely chopped",
-    "Tagliatelle, 350 g",
-    "Water, 2 dl, pasta cooking water",
-    "Whipping cream, 3 dl"
+    "bacon",
+    "butter",
+    "chicken breast fillets",
+    "garlic",
+    "olive oil",
+    "parmesan",
+    "parsley",
+    "pepper",
+    "salt",
+    "shallot",
+    "tagliatelle",
+    "water",
+    "whipping cream",
 ]
 +++
 
@@ -38,48 +42,72 @@ ingredients = [
 
 Ingredient | Quantity | How
 ---|---|---
-Bacon or prosciutto | 150 g | cut into small pieces
-Butter | 1 tbsp | 
-Chicken breast or fillet | 3 pieces | halved horizontally
+Chicken breast fillets | 3 | halved horizontally
+Salt | to taste | divided
+Pepper | to taste | divided, freshly ground
+Bacon | 150 g | or prosciutto, cut into small pieces
+Olive oil | for frying |
+Butter | 1 tbsp | or use the bacon fat
 Garlic | 2 cloves | finely chopped
-Olive oil | for frying | 
-Parmesan | 1.5 dl + extra | for serving
-Parsley | 1 bunch | chopped
-Salt and freshly ground pepper | to taste | 
 Shallot | 1 medium | finely chopped
-Tagliatelle | 350 g | 
-Water | 2 dl | pasta cooking water
-Whipping cream | 3 dl | 
+Tagliatelle | 350 g |
+Water | 2 dl, plus extra as needed | reserved pasta cooking water
+Whipping cream | 3 dl |
+Parmesan | 1.5 dl, plus extra to serve | grated, divided
+Parsley | 1 bunch | chopped
 
 ### Method for Creamy Chicken Pasta
 
 #### Step 1
-Boil water for the **350 g tagliatelle**.
+Halve **3 chicken breast fillets** horizontally. Season with **salt** and **pepper**. Cut **150 g bacon** into small pieces.
 
 #### Step 2
-Cut the **3 pieces chicken** horizontally in half. Cut **150 g bacon or prosciutto** into small pieces. Season the chicken with **salt** and **pepper**.
+Heat **olive oil** in a large skillet. Fry the bacon until crispy, then transfer to a plate.
 
 #### Step 3
-Heat a large skillet with some **olive oil**. Cook the bacon or prosciutto until crispy, then transfer to a plate or small bowl.
+Cook the chicken in the same skillet on both sides until golden and cooked through. Remove from the skillet.
 
 #### Step 4
-In the same skillet, cook the chicken on both sides until golden and cooked through. Remove from the skillet.
+Wipe the skillet and melt **1 tbsp butter**, or use the bacon fat. Add **2 cloves finely chopped garlic** and **1 finely chopped shallot**. Sauté until the shallot is soft and golden.
 
 #### Step 5
-Wipe the skillet and add **1 tbsp butter** (or use the bacon fat). Add **2 cloves finely chopped garlic** and **1 finely chopped shallot**. Sauté until the shallot is soft and golden.
+Meanwhile, cook **350 g tagliatelle** in boiling water with **salt** until al dente. Reserve at least **2 dl pasta cooking water**, then drain.
 
 #### Step 6
-Cook the pasta al dente. Reserve **2 dl of the pasta cooking water**.
+Add **3 dl whipping cream** and **2 dl pasta cooking water** to the skillet. Bring to a boil and cook for 2 minutes until slightly thickened.
 
 #### Step 7
-Add **3 dl whipping cream** and **2 dl pasta cooking water** to the skillet with the shallot. Bring to a boil and cook for 2 minutes until slightly thickened.
+Stir in **1.5 dl grated parmesan**. Season with **salt** and **pepper**.
 
 #### Step 8
-Stir in **1.5 dl grated parmesan** and season with **salt** and **pepper**.
+Add the pasta to the sauce and stir until the sauce clings to it. If the sauce is too thick, add a splash of the extra **pasta cooking water**. If it is too thin, cook it a little longer.
 
 #### Step 9
-Combine the pasta with the sauce, stirring until the sauce clings to the pasta. If the sauce is too thick, add more pasta water; if too thin, cook longer to thicken.
+Chop the chicken. Add the bacon, chicken and **1 bunch chopped parsley**. Serve immediately with extra **parmesan**.
 
-#### Step 10
-Add the bacon, **chopped chicken**, and **1 bunch chopped parsley**. Serve immediately with extra **parmesan**.
+## At a glance
 
+{{< recipe-flow >}}
+ingredients:
+  - 3 chicken breast fillets, halved
+  - salt, pepper
+  - 150 g bacon, in small pieces
+  - olive oil
+  - 1 tbsp butter
+  - 2 cloves garlic, finely chopped
+  - 1 shallot, finely chopped
+  - 350 g tagliatelle
+  - 2 dl pasta cooking water
+  - 3 dl whipping cream
+  - 1.5 dl parmesan + extra, grated
+  - 1 bunch parsley, chopped
+steps:
+  - [1, 2, "season"]
+  - [3, 4, "fry crisp"]
+  - [1, 4, "fry chicken, chop"]
+  - [5, 7, "sauté"]
+  - [8, 9, "cook al dente"]
+  - [5, 10, "boil 2 min"]
+  - [5, 11, "stir in, toss"]
+  - [1, 12, "add, serve"]
+{{< /recipe-flow >}}

@@ -3,57 +3,102 @@ author = "Eivind Halmøy Wolden"
 title = "Kransekake"
 technical_title = "kransekake"
 date = "2025-04-11"
-description = "Traditional Norwegian wreath cake made with almonds."
+description = "Traditional Norwegian wreath cake of stacked almond rings decorated with white icing."
 tags = [
-    "Dessert",
-    "Norwegian",
-    "Baking"
+    "almond",
+    "norwegian",
+    "traditional",
+    "celebration",
+    "gluten-free",
 ]
 categories = [
-    "Desserts"
+    "Baking",
+    "Cake",
+    "Dessert",
 ]
 image = "image.jpg"
-prepTime = "30 mins"
-cookTime = "15-20 mins"
-chillTime = "Overnight"
-recipeYield = "Varies"
+prepTime = "30 minutes"
+cookTime = "15-20 minutes"
+chillTime = ""
+restTime = "Overnight"
+recipeYield = "About 20 servings"
 ingredients = [
     "almonds",
     "egg whites",
+    "icing sugar",
     "sugar",
-    "vinegar"
+    "vinegar",
 ]
 +++
 
 ## Kransekake
 
-### Ingredients for Kransekake
+### Ingredients for the rings
+
 Ingredient | Quantity | How
 ---|---|---
-Almonds | 500 g | roasted
-Sugar | 500 g | 
-Egg whites | 3 | whipped
-Vinegar | ½ tsp | 
+Almonds | 500 g |
+Sugar | 500 g |
+Egg whites | 3 | lightly whipped
 
-### Method for Kransekake
+### Method for the rings
 
 #### Step 1
-Grind **500 g almonds**-
+Grind **500 g almonds**.
 
 #### Step 2
-Roast **500 g ground almonds** twice. Let cool. Mix cooled **almonds**, **500 g sugar**, and **3 whipped egg whites** in a bowl. Keep mixture warm.
+Roast the ground almonds twice until lightly golden. Let cool.
 
 #### Step 3
-Rest dough overnight.
+Mix the cooled almonds with **500 g sugar** and **3 lightly whipped egg whites**. Heat the dough gently in a pot, stirring, until it is warm.
 
 #### Step 4
-Shape dough into finger-sized pieces. Let sit slightly.
+Cover the dough and let it rest overnight.
 
 #### Step 5
-Bake at **180°C** for **15-20 mins**. Cool in forms.
+Roll the dough into finger-thick lengths and press them into kransekake ring forms. Let them sit for a few minutes.
 
 #### Step 6
-Mix **sugar** with **egg white** and **½ tsp vinegar** for icing.
+Bake at 180°C for 15-20 minutes. Cool in the forms.
+
+### Ingredients for the icing
+
+Ingredient | Quantity | How
+---|---|---
+Icing sugar | 150 g |
+Egg white | 1 |
+Vinegar | 1/2 tsp |
+
+### Method for the icing
+
+#### Step 7
+Mix **150 g icing sugar**, **1 egg white** and **1/2 tsp vinegar** into a thick, smooth icing.
+
+#### Step 8
+Stack the rings with the largest at the bottom. Pipe the icing in zigzags over each ring.
 
 ## Notes
-Dough can rest for 2 hours if needed. Adjust baking times based on your oven.
+
+The dough can rest for 2 hours instead of overnight if needed.
+
+Adjust the baking time to your oven.
+
+## At a glance
+
+{{< recipe-flow >}}
+ingredients:
+  - 500 g almonds
+  - 500 g sugar
+  - 3 egg whites, lightly whipped
+  - 150 g icing sugar
+  - 1 egg white
+  - 1/2 tsp vinegar
+steps:
+  - [1, 1, "grind, roast twice"]
+  - [1, 3, "mix, warm"]
+  - [1, 3, "rest overnight"]
+  - [1, 3, "shape rings"]
+  - [1, 3, "bake 180°C, 15-20 min"]
+  - [4, 6, "mix"]
+  - [1, 6, "stack, pipe icing"]
+{{< /recipe-flow >}}

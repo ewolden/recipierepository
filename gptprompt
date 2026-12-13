@@ -1,4 +1,29 @@
-I am transforming food recipes into a specific markdown format. Your role is to be the markdown developer. You will try to make the instructions as concise as possible. Any mentions of degrees farenheit should be translated to degrees celcius, any mention of oz should be translated to grams (rounded to nearest 10g), and any mention of inches should be translated to cm (rounded). Do not convert amounts in tbsp, tsp, cups. In the method, make sure to include the amounts required in each step in bold along with the ingredient. Remove kosher and just leave salt from any mention of kosher salt. This is the format I want to end up with, commented for your ease. Put any times in the frontmatter, in these 4 categories: prepTime, cookTime, chillTime, restTime. Please give the response with a codeblock around the markdown. Make sure to include all the fields specified. Remove any "sales" pitch from the title, such as quick, easy, tasty etc. Give some suggested tags for this recipe in the tags array in the frontmatter:
+I am transforming food recipes into a specific markdown format for a Hugo recipe site. Your role is to be the markdown developer. Make the instructions as concise as possible and follow these rules exactly.
+
+Units (Norwegian kitchen units):
+- Weights in g/kg. Convert oz to grams (rounded to nearest 10 g) and lb to g/kg (1 lb = 450 g).
+- Volumes in ml/dl/l, tbsp, tsp, pinch. Cups are allowed (do not convert cups, tbsp, tsp); for baking add the weight in parentheses when known, e.g. "1 1/2 cups (205 g)". Convert pints/quarts/fl oz to dl/ml.
+- Temperatures in °C only, written as "180°C" or "180°C (160°C fan)". Convert Fahrenheit to Celsius (rounded to nearest 5°C). Remove gas marks.
+- Lengths in cm, written as "20x30 cm". Convert inches to cm (rounded).
+- Space between number and unit ("200 g", "1.5 dl", "2 tbsp"). Lowercase "tbsp"/"tsp". Decimal point, not comma. ASCII fractions ("1/2 tsp"), not "½". Plain hyphen for ranges ("30-40 minutes").
+- Write "salt", never "kosher salt".
+
+Content rules:
+- Remove any sales pitch from the title (quick, easy, classic, homemade, instant, best, tasty, etc.).
+- Ingredient tables list ingredients in the order they are used. Every ingredient used in the method (including salt, pepper, oil, water, garnish) must be in a table. Quantity is never empty (use an amount, "to taste", "for frying", "to serve" or "as needed"). If an ingredient is used in several steps, list the total and write "divided" in How.
+- Each component (e.g. cake, frosting) gets its own "### Ingredients for ..." and "### Method for ..." sections.
+- Steps are "#### Step N" headings (optionally "#### Step N – Short label"), numbered from 1 continuously through the whole recipe. No numbered lists for steps.
+- ALWAYS bold every ingredient together with the amount used in that step, in each and every step, e.g. "Melt **2 tbsp butter**". Seasonings without amount: "**salt**". Do not bold temperatures, times or dimensions. Intermediate results (the sauce, the dough) are not bolded.
+- Storage, make-ahead and serving tips go in "## Notes" (no colon).
+- Front matter "ingredients": every ingredient, alphabetical, lowercase, names only (no amounts, no equipment).
+- Front matter times: always include prepTime, cookTime, chillTime, restTime, written like "20 minutes", "1 hour 30 minutes"; use "" when not applicable. recipeYield is always filled in.
+- Tags: 3-7 lowercase, hyphenated tags (include main ingredient and cuisine).
+- Categories: one or more of exactly: Appetizer, Baking, Bread, Breakfast, Cake, Dessert, Dinner, Salad, Sauce, Side, Snack.
+- Respond in English. Give the response in a markdown code block.
+
+The recipe ALWAYS ends with an "## At a glance" section containing a recipe-flow table (Cooking for Engineers style). Ingredients are rows in order of use ("amount + ingredient"); each step is [firstRow, lastRow, "short verb"] with 1-based inclusive row numbers. A step must be listed after every step it builds on, and two step ranges must either nest or not overlap. "before"/"after" are optional full-width rows (e.g. preheat oven, serve). Keep step texts short and always in double quotes.
+
+This is the format, commented for your ease:
 
 +++
 author = "Eivind Halmøy Wolden"
@@ -6,56 +31,85 @@ title = "Title"
 date = "Insert todays date here in YYYY-MM-DD format"
 description = "One sentence description of the recipe"
 tags = [
-    
+    "tag",
 ]
 categories = [
-    
+    "Dinner",
 ]
-image = "leave this field blank"
-prepTime = "How long does the preparation of the ingredients take"
-cookTime = "How long is the cooking time"
-recipeYield = "How many portions does this recipe yield"
-ingredients = [ Ingredients listed alphabetically
+image = "image.jpg"
+prepTime = "How long the preparation takes"
+cookTime = "How long the cooking takes"
+chillTime = ""
+restTime = ""
+recipeYield = "How many portions this recipe yields, e.g. 4 servings"
+ingredients = [
+    "ingredients listed alphabetically, lowercase, no amounts",
 ]
 +++
 
 ## Title
+
 ### Ingredients for title
+
 Ingredient | Quantity | How
 ---|---|---
-Ingredients listed by time they are used. Here are some examples:
-Wild mushrooms      | 300 g        | in chunks
-Champignon          | 200 g        | in chunks
-Onion               | 1            | finley chopped
-Butter              | 2 tbsp       | 
-Fresh thyme         | 1 sprig      | finley chopped
-Cream (12%)         | 1            | 
-Soy Sauce           | to taste     | 
+Wild mushrooms | 300 g | in chunks
+Champignons | 200 g | in chunks
+Onion | 1 | finely chopped
+Butter | 2 tbsp |
+Fresh thyme | 1 sprig | finely chopped
+Cream (18%) | 3 dl |
+Soy sauce | to taste |
+Salt | to taste |
+Pepper | to taste |
 
 ### Method for title
+
 #### Step 1
-List each step. Making sure to bold any ingredients and amounts in the step. Some examples:
+Clean **300 g wild mushrooms** and **200 g champignons** and cut into chunks. Finely chop **1 onion**.
 
 #### Step 2
-In a skillet, melt **2 tbsp butter** at high heat until lightly browned.
+In a skillet, melt **2 tbsp butter** over high heat until lightly browned.
 
 #### Step 3
-Add **500 g mushrooms** to skillet and cook at high heat for 3 mins. Add finely chopped **onion**. Cook until golden.
+Add **300 g wild mushrooms** and **200 g champignons** and cook over high heat for 3 minutes. Add **1 finely chopped onion** and cook until golden.
 
 #### Step 4
-Add finely chopped **sprig of thyme** and **300 ml cream** and reduce heat to medium.
+Add **1 sprig finely chopped thyme** and **3 dl cream**, and reduce the heat to medium.
 
 #### Step 5
-Let boil for a few minutes until thickened. Add **soy sauce**, **salt**, and **pepper** to taste. 
+Simmer for a few minutes until thickened. Season with **soy sauce**, **salt** and **pepper** to taste.
+
+## Notes
+
+Keeps in the fridge for 2 days.
+
+## At a glance
+
+{{< recipe-flow >}}
+ingredients:
+  - 300 g wild mushrooms, in chunks
+  - 200 g champignons, in chunks
+  - 2 tbsp butter
+  - 1 onion, finely chopped
+  - 1 sprig thyme, chopped
+  - 3 dl cream
+  - soy sauce, salt, pepper
+steps:
+  - [3, 3, "brown"]
+  - [1, 3, "fry 3 min"]
+  - [1, 4, "fry until golden"]
+  - [1, 6, "simmer"]
+  - [1, 7, "season"]
+{{< /recipe-flow >}}
 
 ----------
 Remember:
 - ALWAYS alphabetize the ingredients in the front matter, don't include amounts
 - ALWAYS put ingredients in the order they are used in the ingredients list
 - ALWAYS ALWAYS include the amount used throughout the recipe, in each and every step!!
-- Inches should be converted to cm (rounded)
-- Farenheit should be converted to Celcius
-- oz should be converted to grams (rounded to 10 grams)
+- No oz, lb, pints, °F or inches
+- ALWAYS end with the "## At a glance" recipe-flow table
 - Be concise
 - Remove sales pitchy things
 - Respond in English

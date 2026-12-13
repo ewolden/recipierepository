@@ -1,0 +1,138 @@
+{{- /*
+  Tabular "recipe flow" (Cooking for Engineers style). See AGENTS.md for authoring rules.
+
+  {{< recipe-flow >}}
+  title: Optional caption
+  before:
+    - Preheat the oven to 175°C
+  ingredients:
+    - 115 g butter
+    - 200 g sugar
+  steps:
+    - [1, 1, "melt"]
+    - [1, 2, "mix"]
+  after:
+    - Optional full-width rows at the bottom
+  {{< /recipe-flow >}}
+
+  Each step is [firstRow, lastRow, "text"], using 1-based ingredient rows (inclusive).
+  A step must be listed after every step it builds on, and ranges must either nest or
+  not overlap at all. Columns and blank cells are computed automatically.
+*/ -}}
+{{- $pos := .Position -}}
+{{- $raw := trim .Inner "\n\r " -}}
+{{- if not $raw -}}{{- errorf "recipe-flow: empty shortcode at %s" $pos -}}{{- end -}}
+{{- $res := resources.FromString (printf "recipe-flow/%s.yaml" (md5 $raw)) $raw -}}
+{{- $data := $res | transform.Unmarshal -}}
+{{- $ingredients := $data.ingredients | default slice -}}
+{{- $n := len $ingredients -}}
+{{- if eq $n 0 -}}{{- errorf "recipe-flow: no ingredients at %s" $pos -}}{{- end -}}
+
+{{- /* Parse and validate steps */ -}}
+{{- $steps := slice -}}
+{{- range $i, $s := $data.steps | default slice -}}
+  {{- if ne (len $s) 3 -}}{{- errorf "recipe-flow: step %d must be [from, to, \"text\"] at %s" (add $i 1) $pos -}}{{- end -}}
+  {{- $from := int (index $s 0) -}}
+  {{- $to := int (index $s 1) -}}
+  {{- if or (lt $from 1) (gt $to $n) (gt $from $to) -}}
+    {{- errorf "recipe-flow: step %d range [%d, %d] is outside 1..%d at %s" (add $i 1) $from $to $n $pos -}}
+  {{- end -}}
+  {{- $steps = $steps | append (dict "i" $i "from" $from "to" $to "text" (string (index $s 2))) -}}
+{{- end -}}
+
+{{- range $a := $steps -}}
+  {{- range $b := $steps -}}
+    {{- if and (lt $a.i $b.i) (le $a.from $b.to) (le $b.from $a.to) -}}
+      {{- if not (and (le $b.from $a.from) (ge $b.to $a.to)) -}}
+        {{- errorf "recipe-flow: step %d [%d, %d] overlaps later step %d [%d, %d] without being nested inside it at %s" (add $a.i 1) $a.from $a.to (add $b.i 1) $b.from $b.to $pos -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* Parent = first later step whose range contains this one; column = 1 + deepest child */ -}}
+{{- $parent := dict -}}
+{{- $col := dict -}}
+{{- $maxCol := 0 -}}
+{{- range $a := $steps -}}
+  {{- $c := 1 -}}
+  {{- range $k := $steps -}}
+    {{- if and (lt $k.i $a.i) (eq (index $parent (string $k.i)) $a.i) -}}
+      {{- $c = math.Max $c (add (index $col (string $k.i)) 1) | int -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $col = merge $col (dict (string $a.i) $c) -}}
+  {{- $maxCol = math.Max $maxCol $c | int -}}
+  {{- $p := -1 -}}
+  {{- range $b := $steps -}}
+    {{- if and (eq $p -1) (gt $b.i $a.i) (le $b.from $a.from) (ge $b.to $a.to) -}}{{- $p = $b.i -}}{{- end -}}
+  {{- end -}}
+  {{- $parent = merge $parent (dict (string $a.i) $p) -}}
+{{- end -}}
+
+{{- /* Cells: one per step, plus blank rectangles between each node and its parent */ -}}
+{{- $cells := slice -}}
+{{- $nodes := slice (dict "i" -1 "from" 1 "to" $n "col" (add $maxCol 1)) -}}
+{{- range $steps -}}
+  {{- $c := index $col (string .i) -}}
+  {{- $cells = $cells | append (dict "row" .from "col" $c "rowspan" (add (sub .to .from) 1) "colspan" 1 "text" .text "kind" "step") -}}
+  {{- $nodes = $nodes | append (dict "i" .i "from" .from "to" .to "col" $c) -}}
+{{- end -}}
+
+{{- range $node := $nodes -}}
+  {{- $runStart := 0 -}}
+  {{- $skipUntil := 0 -}}
+  {{- range $r := seq $node.from $node.to -}}
+    {{- if le $r $skipUntil -}}{{- continue -}}{{- end -}}
+    {{- $child := dict -}}
+    {{- range $k := $steps -}}
+      {{- if and (eq (index $parent (string $k.i)) $node.i) (eq $k.from $r) -}}{{- $child = $k -}}{{- end -}}
+    {{- end -}}
+    {{- if $child -}}
+      {{- if gt $runStart 0 -}}
+        {{- if gt $node.col 1 -}}
+          {{- $cells = $cells | append (dict "row" $runStart "col" 1 "rowspan" (sub $r $runStart) "colspan" (sub $node.col 1) "kind" "blank") -}}
+        {{- end -}}
+        {{- $runStart = 0 -}}
+      {{- end -}}
+      {{- $cc := index $col (string $child.i) -}}
+      {{- if lt (add $cc 1) $node.col -}}
+        {{- $cells = $cells | append (dict "row" $child.from "col" (add $cc 1) "rowspan" (add (sub $child.to $child.from) 1) "colspan" (sub (sub $node.col $cc) 1) "kind" "blank") -}}
+      {{- end -}}
+      {{- $skipUntil = $child.to -}}
+    {{- else if eq $runStart 0 -}}
+      {{- $runStart = $r -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if and (gt $runStart 0) (gt $node.col 1) -}}
+    {{- $cells = $cells | append (dict "row" $runStart "col" 1 "rowspan" (add (sub $node.to $runStart) 1) "colspan" (sub $node.col 1) "kind" "blank") -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $width := add $maxCol 1 -}}
+<div class="recipe-flow">
+<table>
+{{- with $data.title }}<caption>{{ . | markdownify }}</caption>{{ end }}
+<tbody>
+{{- range $data.before }}
+<tr class="recipe-flow-note"><td colspan="{{ $width }}">{{ . | markdownify }}</td></tr>
+{{- end }}
+{{- range $r, $ing := $ingredients }}
+{{- $row := add $r 1 }}
+<tr>
+<td class="recipe-flow-ingredient">{{ $ing | markdownify }}</td>
+{{- range sort (where $cells "row" $row) "col" }}
+{{- if eq .kind "step" }}
+<td class="recipe-flow-step" rowspan="{{ .rowspan }}">{{ .text | markdownify }}</td>
+{{- else }}
+<td class="recipe-flow-blank" rowspan="{{ .rowspan }}"{{ if gt .colspan 1 }} colspan="{{ .colspan }}"{{ end }}></td>
+{{- end }}
+{{- end }}
+</tr>
+{{- end }}
+{{- range $data.after }}
+<tr class="recipe-flow-note"><td colspan="{{ $width }}">{{ . | markdownify }}</td></tr>
+{{- end }}
+</tbody>
+</table>
+</div>

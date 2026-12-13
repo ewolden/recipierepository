@@ -2,74 +2,123 @@
 author = "Eivind Halmøy Wolden"
 title = "Fried Goat Cheese"
 date = "2023-09-05"
-description = "Crispy, pan-seared goat cheese medallions flavored with fresh herbs and honey."
+description = "Panko-crusted goat cheese medallions flavoured with fresh herbs and honey, pan-fried until golden."
 tags = [
-  "snack",
-  "cheesy",
-  "tapas"
+    "goat-cheese",
+    "cheese",
+    "honey",
+    "fried",
+    "tapas",
+    "vegetarian",
 ]
 categories = [
-  "snack",
-  "tapas"
+    "Appetizer",
+    "Snack",
 ]
-image = ""
-prepTime = "45 minutes"
+image = "image.jpg"
+prepTime = "15 minutes"
 cookTime = "10 minutes"
-recipeYield = "8 servings"
+chillTime = "20-30 minutes"
+restTime = ""
+recipeYield = "8 medallions"
 ingredients = [
-    "Olive oil",
-    "Black pepper",
-    "Egg",
-    "Flour",
-    "Garlic powder",
-    "Goat cheese log",
-    "Honey",
-    "Milk",
-    "Panko breadcrumbs",
-    "Rosemary",
-    "Salt",
-    "Thyme"
+    "black pepper",
+    "egg",
+    "flour",
+    "fresh herbs",
+    "garlic powder",
+    "goat cheese",
+    "honey",
+    "milk",
+    "olive oil",
+    "panko breadcrumbs",
+    "rosemary",
+    "salt",
+    "thyme",
 ]
 +++
 
 ## Fried Goat Cheese
-### Ingredients for Fried Goat Cheese
+
+### Ingredients for the goat cheese
+
 Ingredient | Quantity | How
 ---|---|---
-Goat cheese log | 255 g | softened
-Rosemary | ½ tsp | fresh, finely chopped
-Thyme | ½ tsp | fresh, finely chopped
+Goat cheese | 255 g | log, softened
+Rosemary | 1/2 tsp | fresh, finely chopped
+Thyme | 1/2 tsp | fresh, finely chopped
 Honey | 1 tbsp |
-Flour | ⅓ cup | gluten-free 1-to-1
-Salt | ¼ tsp | to taste
-Black pepper | ⅛ tsp | to taste
+Flour | 1/3 cup | or gluten-free
+Salt | 1/4 tsp |
+Black pepper | 1/8 tsp |
 Egg | 1 |
 Milk | 1 tbsp |
-Panko breadcrumbs | ⅔ cup | gluten-free
-Garlic powder | ½ tsp |
-Olive oil | 2-3 tbsp |
+Panko breadcrumbs | 2/3 cup | or gluten-free
+Garlic powder | 1/2 tsp |
+Olive oil | 2-3 tbsp | or avocado oil
 
-### Method for Fried Goat Cheese
+### Method for the goat cheese
+
 #### Step 1
-In a medium-sized bowl, mix together **255 g softened goat cheese**, **½ tsp rosemary**, **½ tsp thyme**, and **1 tbsp honey**.
+In a medium bowl, mix **255 g softened goat cheese**, **1/2 tsp chopped rosemary**, **1/2 tsp chopped thyme** and **1 tbsp honey**.
 
 #### Step 2
-Place goat cheese mixture on wax or parchment paper and roll into a log. Freeze for 20-30 mins or refrigerate for at least 2 hrs.
+Place the mixture on baking paper and roll into a log. Freeze for 20-30 minutes, or refrigerate for at least 2 hours.
 
 #### Step 3
-Cut the hardened goat cheese log into **8 medallions** using a sharp knife.
+Cut the firm log into 8 medallions with a sharp knife.
 
 #### Step 4
-Prepare three separate shallow bowls:
-1. In the first bowl, mix **⅓ cup flour**, **¼ tsp salt**, and **⅛ tsp black pepper**.
-2. In the second bowl, whisk **1 egg** and **1 tbsp milk**.
-3. In the third bowl, mix **⅔ cup Panko breadcrumbs** and **½ tsp garlic powder**.
+Prepare three shallow bowls. In the first, mix **1/3 cup flour**, **1/4 tsp salt** and **1/8 tsp black pepper**. In the second, whisk **1 egg** with **1 tbsp milk**. In the third, mix **2/3 cup panko breadcrumbs** with **1/2 tsp garlic powder**.
 
 #### Step 5
-Dip each goat cheese medallion in the flour mixture, then in the egg wash, and finally coat with the Panko breadcrumbs. 
+Dip each medallion in the flour, then in the egg wash, and finally coat with the breadcrumbs.
 
 #### Step 6
-In a large skillet, heat **2-3 tbsp avocado oil or olive oil** over medium heat. Cook **4 goat cheese slices** for 1-2 mins per side or until golden. Remove and place on a paper-towel-lined plate.
+Heat **2-3 tbsp olive oil** in a large frying pan over medium heat. Fry the medallions in batches of 4 for 1-2 minutes per side, until golden. Drain on a plate lined with paper towels.
+
+### Ingredients for serving
+
+Ingredient | Quantity | How
+---|---|---
+Honey | to serve |
+Fresh herbs | to serve | e.g. rosemary or thyme
+
+### Method for serving
 
 #### Step 7
-Serve with a Fall Harvest Salad or as an appetizer with additional **honey** and **fresh herbs**.
+Drizzle with **honey** and sprinkle with **fresh herbs**.
+
+## Notes
+
+Serve as an appetizer or on top of a green salad.
+
+## At a glance
+
+{{< recipe-flow >}}
+ingredients:
+  - 255 g goat cheese, softened
+  - 1/2 tsp rosemary, chopped
+  - 1/2 tsp thyme, chopped
+  - 1 tbsp honey
+  - 1/3 cup flour
+  - 1/4 tsp salt
+  - 1/8 tsp black pepper
+  - 1 egg
+  - 1 tbsp milk
+  - 2/3 cup panko breadcrumbs
+  - 1/2 tsp garlic powder
+  - 2-3 tbsp olive oil
+  - honey
+  - fresh herbs
+steps:
+  - [1, 4, "mix"]
+  - [1, 4, "roll, freeze 20-30 min"]
+  - [1, 4, "cut into 8"]
+  - [5, 7, "mix"]
+  - [8, 9, "whisk"]
+  - [10, 11, "mix"]
+  - [1, 11, "coat"]
+  - [1, 12, "fry 1-2 min per side"]
+  - [1, 14, "drizzle, sprinkle"]
+{{< /recipe-flow >}}

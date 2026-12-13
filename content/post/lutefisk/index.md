@@ -2,61 +2,94 @@
 author = "Eivind Halmøy Wolden"
 title = "Lutefisk"
 date = "2023-12-13"
-description = "A traditional Norwegian lutefisk recipe, featuring baked fish with bacon and potatoes."
+description = "Traditional Norwegian oven-baked lutefisk served with bacon, potatoes and the usual trimmings."
 tags = [
-    "Norwegian",
-    "Traditional",
-    "Fish",
-    "Holiday",
-    "Christmas"
+    "norwegian",
+    "fish",
+    "lutefisk",
+    "christmas",
+    "traditional",
 ]
 categories = [
-    "Main Course",
-    "Traditional"
+    "Dinner",
 ]
 image = "lutefisk.jpg"
-prepTime = "2-3 hours"
+prepTime = "15 minutes"
 cookTime = "40-80 minutes"
-recipeYield = "Serves 4-6"
-ingredients = [ 
-    "Bacon, diced",
-    "Butter",
-    "Brown cheese",
-    "Lutefisk",
-    "Mushy peas",
-    "Potatoes",
-    "Light syrup",
-    "Salt",
-    "Soft potato bread"
+chillTime = "2-3 hours"
+restTime = ""
+recipeYield = "4-6 servings"
+ingredients = [
+    "bacon",
+    "brown cheese",
+    "butter",
+    "light syrup",
+    "lutefisk",
+    "mushy peas",
+    "pepper",
+    "potatoes",
+    "salt",
+    "soft potato bread",
 ]
 +++
 
 ## Lutefisk
+
 ### Ingredients for Lutefisk
+
 Ingredient | Quantity | How
 ---|---|---
-Lutefisk           | 2 kg          | 
-Salt               | 1.5 tbsp       | 
-Potatoes           | 800 g         | peeled 
-Bacon, diced       | 400 g         | 
-Butter    | 100 g         | (optional) 
-Light syrup | to taste | 
-Brown cheese | to taste  | finley grated
+Lutefisk | 2 kg |
+Salt | 1.5 tbsp, plus extra to taste | divided
+Pepper | to taste | ground
+Potatoes | 800 g | peeled
+Bacon | 400 g | diced
+Butter | 100 g | optional
+Light syrup | to serve |
+Brown cheese | to serve | finely grated
 Soft potato bread | 12 |
-Mushy peas | 400 g | 
+Mushy peas | 400 g |
 
 ### Method for Lutefisk
+
 #### Step 1
-Place the lutefisk skin-side down on a baking rack over a baking tray. Sprinkle generously with **1.5 tbsp salt** and refrigerate for 2-3 hours to firm up and enhance flavor.
+Place **2 kg lutefisk** skin side down on a rack over a baking tray. Sprinkle generously with **1.5 tbsp salt**. Refrigerate for 2-3 hours to firm up the fish.
 
 #### Step 2
-Rinse off the salt from the fish and the tray. Place the fish pieces in the tray. Season with **salt** and some ground **pepper**. Cover the tray with aluminum foil and bake in a preheated oven at **225°C** for 30-40 minutes, depending on the size and firmness of the fish pieces.
+Preheat the oven to 225°C. Rinse the salt off the fish and the tray. Place the fish in the tray. Season with **salt** and **pepper**. Cover with aluminium foil. Bake for 30-40 minutes, depending on the size and firmness of the pieces.
 
 #### Step 3
-While the fish is in the oven, boil the **800 g potatoes**. It's extra nice if you peel them before boiling.
+Meanwhile, boil **800 g peeled potatoes** until tender.
 
 #### Step 4
-Fry **400 g diced bacon** in a pan until crisp. Add a little **butter** or pork fat if needed for extra fat. Keep warm for serving. 
+Fry **400 g diced bacon** in a pan until crisp. Add **100 g butter** if you need more fat. Keep warm.
 
 #### Step 5
-Serve with **light syrup**, **finley grated brown cheese**, **soft potato bread**, and **mushy peas**.
+Serve the fish with the potatoes and bacon, **light syrup**, **finely grated brown cheese**, **12 soft potato breads** and **400 g mushy peas**.
+
+## Notes
+
+Pork fat can be used instead of butter for the bacon.
+
+## At a glance
+
+{{< recipe-flow >}}
+ingredients:
+  - 2 kg lutefisk
+  - 1.5 tbsp salt
+  - salt, pepper
+  - 800 g potatoes, peeled
+  - 400 g bacon, diced
+  - 100 g butter (optional)
+  - light syrup
+  - brown cheese, finely grated
+  - 12 soft potato breads
+  - 400 g mushy peas
+steps:
+  - [1, 2, "salt, chill 2-3 h"]
+  - [1, 3, "rinse, season"]
+  - [1, 3, "bake 225°C, 30-40 min"]
+  - [4, 4, "boil"]
+  - [5, 6, "fry until crisp"]
+  - [1, 10, "serve"]
+{{< /recipe-flow >}}

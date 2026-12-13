@@ -2,63 +2,103 @@
 author = "Eivind Halmøy Wolden"
 title = "Cream Cheese Chicken"
 date = "2023-09-05"
-description = "Creamy chicken skillet with mushrooms and mozzarella, ready in less than 30 minutes."
+description = "Chicken skillet with mushrooms, cream cheese and mozzarella, served over rice."
 tags = [
-    "cream cheese",
     "chicken",
+    "cream-cheese",
+    "mushroom",
+    "rice",
     "quick",
-    "rice"
+    "american",
 ]
 categories = [
-    "dinner"
+    "Dinner",
 ]
 image = "cream_chicken.jpg"
 prepTime = "10 minutes"
 cookTime = "20 minutes"
+chillTime = ""
+restTime = ""
 recipeYield = "4 servings"
 ingredients = [
-    "Boneless, skinless chicken breast",
-    "Extra-virgin olive oil",
-    "Garlic",
-    "Low-sodium chicken broth",
-    "Mozzarella cheese",
-    "Onion",
-    "Plain cream cheese",
-    "White button mushrooms"
+    "chicken breast",
+    "chicken broth",
+    "cream cheese",
+    "garlic",
+    "mozzarella",
+    "olive oil",
+    "onion",
+    "parsley",
+    "pepper",
+    "rice",
+    "salt",
+    "white button mushrooms",
 ]
 +++
 
-## Easy Cream Cheese Chicken
-### Ingredients for Easy Cream Cheese Chicken
+## Cream Cheese Chicken
+
+### Ingredients for Cream Cheese Chicken
+
 Ingredient | Quantity | How
 ---|---|---
-Extra-virgin olive oil | 2 tsp  | 
-Onion                   | 1 small| chopped
-White button mushrooms  | 230 g  | sliced
-Garlic                  | 2 cloves | minced
-Boneless, skinless chicken breast | 680 g | cut in strips
-Plain cream cheese      | 120 g  | 
-Low-sodium chicken broth| 1/4 cup | 
-Mozzarella cheese       | 1/4 to 1/2 cup | shredded
+Olive oil | 2 tsp | extra-virgin
+Onion | 1 small | chopped
+White button mushrooms | 230 g | sliced
+Garlic | 2 cloves | minced
+Chicken breast | 680 g | boneless, skinless
+Salt | to taste | divided
+Pepper | to taste | divided
+Cream cheese | 120 g | plain
+Chicken broth | 1/4 cup | low-sodium
+Mozzarella | 1/4-1/2 cup | shredded
+Rice | to serve | steamed
+Fresh parsley | to serve | chopped, optional
 
-### Method for Easy Cream Cheese Chicken
+### Method for Cream Cheese Chicken
+
 #### Step 1
 Heat a large skillet over medium heat and add **2 tsp extra-virgin olive oil**.
 
 #### Step 2
-Add chopped **onion** and **230 g white button mushrooms**. Sauté for 4-5 minutes. Add minced **2 cloves garlic** and sauté for another 30 seconds.
+Add **1 small chopped onion** and **230 g sliced white button mushrooms**. Sauté for 4-5 minutes. Add **2 cloves minced garlic** and sauté for another 30 seconds.
 
 #### Step 3
-Slice **680 g boneless, skinless chicken breast** into strips and season with **salt** and **pepper**.
+Cut **680 g chicken breast** into strips. Season with **salt** and **pepper**.
 
 #### Step 4
-Increase the heat to medium-high. Add seasoned **chicken strips** to the pan. Sear for 6-8 minutes, turning once, until golden brown.
+Increase the heat to medium-high. Add the chicken to the pan. Sear for 6-8 minutes, turning once, until golden brown.
 
 #### Step 5
-Add **120 g plain cream cheese** and **1/4 cup low-sodium chicken broth**. Stir until the cream cheese is melted and well incorporated.
+Add **120 g cream cheese** and **1/4 cup low-sodium chicken broth**. Stir until the cream cheese is melted and well incorporated.
 
 #### Step 6
-Sprinkle **1/4 to 1/2 cup mozzarella cheese** over the pan, then cover, reduce heat, and cook another 2-3 minutes until chicken is cooked through (it should reach 74°C if using a meat thermometer). Season to taste with extra **salt** and **pepper**.
+Sprinkle **1/4-1/2 cup shredded mozzarella** over the pan. Cover, reduce the heat and cook for another 2-3 minutes, until the chicken is cooked through (74°C on a meat thermometer). Season with **salt** and **pepper**.
 
 #### Step 7
-Serve the chicken and mushrooms over steamed rice, with optional **chopped fresh parsley** if desired.
+Serve the chicken and mushrooms over **steamed rice**, garnished with **chopped fresh parsley** if you like.
+
+## At a glance
+
+{{< recipe-flow >}}
+ingredients:
+  - 2 tsp olive oil
+  - 1 small onion, chopped
+  - 230 g white button mushrooms, sliced
+  - 2 cloves garlic, minced
+  - 680 g chicken breast, in strips
+  - salt, pepper
+  - 120 g cream cheese
+  - 1/4 cup chicken broth
+  - 1/4-1/2 cup mozzarella, shredded
+  - rice, steamed
+  - fresh parsley, chopped
+steps:
+  - [1, 3, "sauté 4-5 min"]
+  - [1, 4, "add, 30 sec"]
+  - [5, 6, "season"]
+  - [1, 6, "sear 6-8 min"]
+  - [1, 8, "stir in"]
+  - [1, 9, "cover, 2-3 min"]
+  - [1, 11, "serve"]
+{{< /recipe-flow >}}

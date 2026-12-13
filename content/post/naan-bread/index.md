@@ -1,68 +1,106 @@
 +++
 author = "Eivind Halmøy Wolden"
-title = "Instant Stovetop Naans"
+title = "Stovetop Naan"
+slug = "instant-stovetop-naans"
 date = "2023-10-13"
-description = "An instant naan recipe delivering restaurant quality results."
+description = "Soft naan made with self-raising flour and cooked in a hot pan."
 tags = [
     "naan",
     "bread",
     "indian",
-    "stovetop"
+    "flatbread",
+    "stovetop",
 ]
 categories = [
-    "bread",
-    "indian",
-    "side"
+    "Bread",
+    "Side",
 ]
-image = ""
+image = "image.jpg"
 prepTime = "10 minutes"
 cookTime = "20 minutes"
+chillTime = ""
+restTime = "30 minutes"
 recipeYield = "6 naans"
 ingredients = [
-    "Canola oil",
-    "Egg",
-    "Full-fat milk",
-    "Ghee or butter",
-    "Nigella seeds (black onion seeds)",
-    "Salt",
-    "Self-raising (self-rising) flour",
-    "Sugar",
-    "Water"
+    "butter",
+    "canola oil",
+    "egg",
+    "full-fat milk",
+    "ghee",
+    "nigella seeds",
+    "salt",
+    "self-raising flour",
+    "sugar",
+    "water",
 ]
 +++
 
-## Instant Stovetop Naans
-### Ingredients for Instant Stovetop Naans
+## Stovetop Naan
+
+### Ingredients for Stovetop Naan
+
 Ingredient | Quantity | How
 ---|---|---
-Self-raising flour   | 250 g       | sifted plus extra as needed
-Full-fat milk        | 125 ml      | warm
-Water                | 110 ml      | 
-Sugar                | 1.5 tbsp    |
-Salt                 | 1 tsp       |
-Egg                  | 1           | lightly beaten
-Nigella seeds        | 1.5 tsp     |
-Canola oil           | 35 ml       |
-Ghee or butter       |             | for brushing
+Full-fat milk | 125 ml | warm
+Water | 110 ml |
+Egg | 1 | lightly beaten
+Salt | 1 tsp |
+Sugar | 1.5 tbsp |
+Nigella seeds | 1.5 tsp |
+Self-raising flour | 250 g | sifted
+Self-raising flour, extra | as needed |
+Canola oil | 35 ml | for fingers and brushing
+Ghee or butter | 2 tbsp | melted, for brushing
 
-### Method for Instant Stovetop Naans
+### Method for Stovetop Naan
+
 #### Step 1
-Pour **125 ml milk** and **110 ml water** into a large mixing bowl. Add the **egg**, **1 tsp salt**, **1.5 tbsp sugar**, and **1.5 tsp nigella seeds** and whisk well.
+Pour **125 ml warm full-fat milk** and **110 ml water** into a large mixing bowl. Add **1 lightly beaten egg**, **1 tsp salt**, **1.5 tbsp sugar** and **1.5 tsp nigella seeds**. Whisk well.
 
 #### Step 2
-Slowly pour in the **250 g flour**, whisking continuously. The mixture will appear soupy. You may choose to cover the dough with a wet cloth and let it sit for 3 hours or overnight for optimal results.
+Slowly pour in **250 g sifted self-raising flour**, whisking continuously. The mixture will look soupy.
 
 #### Step 3
-When ready to make the naans, gradually add more self-rising flour until the dough is soft and slightly sticky. For reference, approximately 7 handfuls of flour were added in the original recipe.
+Gradually add **extra self-raising flour as needed** until the dough is soft and slightly sticky.
 
 #### Step 4
-Divide the dough into **six spongy dough balls**. Let them sit covered for about 30 minutes or move directly to the next step.
+Divide the dough into 6 balls. Cover and let rest for 30 minutes.
 
 #### Step 5
-Using oiled fingers, flatten the dough balls without needing a rolling pin. Brush the tops lightly with **canola oil**.
+Coat your fingers with some of the **35 ml canola oil**. Flatten the dough balls by hand. Brush the tops lightly with the remaining oil.
 
 #### Step 6
-In a heated pan over medium-high heat, place the naan in it, oil side up. As it cooks, bubbles will form. Use a blow torch to brown the bubbles if available. If using a gas stove with a cast iron pan, turn the naan towards the flame. Otherwise, flipping is an option. Brush with melted **ghee** or **butter** to serve.
+Heat a pan over medium-high heat. Place a naan in the pan, oiled side up. Cook until bubbles form on top. Brown the bubbles with a blow torch, or turn the naan towards a gas flame, or flip it.
 
 #### Step 7
-Keep warm and repeat for the remaining naans.
+Brush with some of the **2 tbsp melted ghee or butter**. Keep warm and repeat with the remaining naans.
+
+## Notes
+
+For the best result, cover the soupy batter from step 2 with a wet cloth and let it sit for 3 hours or overnight before adding the extra flour. Expect to add about 7 handfuls of extra flour. The 30-minute rest in step 4 can be skipped.
+
+If using a gas stove, a cast iron pan lets you turn the naan towards the flame to brown the top.
+
+## At a glance
+
+{{< recipe-flow >}}
+ingredients:
+  - 125 ml full-fat milk, warm
+  - 110 ml water
+  - 1 egg, beaten
+  - 1 tsp salt
+  - 1.5 tbsp sugar
+  - 1.5 tsp nigella seeds
+  - 250 g self-raising flour, sifted
+  - extra self-raising flour, as needed
+  - 35 ml canola oil
+  - 2 tbsp ghee or butter, melted
+steps:
+  - [1, 6, "whisk"]
+  - [1, 7, "whisk in"]
+  - [1, 8, "work in"]
+  - [1, 8, "divide in 6, rest 30 min"]
+  - [1, 9, "flatten, brush"]
+  - [1, 9, "cook in hot pan"]
+  - [1, 10, "brush"]
+{{< /recipe-flow >}}

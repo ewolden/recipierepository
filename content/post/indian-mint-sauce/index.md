@@ -2,54 +2,83 @@
 author = "Eivind Halmøy Wolden"
 title = "Mint Sauce"
 date = "2023-10-13"
-description = "A mint sauce recipe"
+description = "A sweet and tangy Indian-style yoghurt mint sauce with mango chutney and lime."
 tags = [
-    "sauce",
+    "indian",
     "mint",
-    "condiment"
+    "yoghurt",
+    "condiment",
+    "no-cook",
 ]
 categories = [
-    "side",
-    "indian"
+    "Sauce",
 ]
-image = ""
+image = "image.jpg"
 prepTime = "15 minutes"
-cookTime = "0 minutes"
-recipeYield = "Variable, based on taste and consistency preference"
+cookTime = ""
+chillTime = ""
+restTime = ""
+recipeYield = "1 small bowl (about 4 servings)"
 ingredients = [
-    "Greek yoghurt",
-    "Classic Mint Sauce",
-    "Mild Mango Chutney",
-    "Home Baking Lime Juice",
-    "Water",
-    "Liquid food colouring (green or yellow)"
+    "greek yoghurt",
+    "ground red chilli",
+    "lime juice",
+    "liquid food colouring",
+    "mild mango chutney",
+    "mint sauce",
+    "water",
 ]
 +++
 
 ## Mint Sauce
+
 ### Ingredients for Mint Sauce
+
 Ingredient | Quantity | How
 ---|---|---
-Greek yoghurt       | 3 tbsp     | full fat
-Classic Mint Sauce  | 1 tbsp | 
-Mild Mango Chutney  | 2-3 tbsp | without mango pieces: just the sticky sauce
-Home Baking Lime Juice | 1 tbsp | 
-Water               | to achieve desired consistency | 
-Liquid food colouring | a few drops | green or yellow, based on preference
+Greek yoghurt | 3 tbsp | full fat
+Mint sauce (jarred) | 1 tbsp |
+Mild mango chutney | 2-3 tbsp | sauce only, no mango pieces
+Lime juice | 1 tbsp |
+Liquid food colouring | a few drops | green or yellow
+Water | as needed |
+Ground red chilli | 1 pinch | optional
 
 ### Method for Mint Sauce
+
 #### Step 1
-In a mixing bowl, start with **3 tbsp Greek yoghurt**.
+Put **3 tbsp Greek yoghurt** in a mixing bowl.
 
 #### Step 2
-Add **1 tbsp of Classic Mint Sauce** and **2-3 tbsp of Mild Mango Chutney** (without mango pieces).
+Add **1 tbsp mint sauce** and **2-3 tbsp mild mango chutney**, using only the sauce and not the mango pieces.
 
 #### Step 3
-Add **1 tbsp of Home Baking Lime Juice** to the mixture.
+Add **1 tbsp lime juice**.
 
 #### Step 4
-Stir in a few drops of **liquid food colouring**, either green or yellow based on your preference, until the mixture becomes homogeneous and reaches the desired colour.
+Stir in **a few drops liquid food colouring** until the sauce is smooth and evenly coloured.
 
 #### Step 5
-Dilute with **water** until you achieve your desired consistency. Optional: You can add ground red chilli or deggi mirch, but this is not essential.
+Thin with **water** to the desired consistency. Stir in **1 pinch ground red chilli**, if using.
 
+## Notes
+
+Deggi mirch can be used instead of the ground red chilli.
+
+## At a glance
+
+{{< recipe-flow >}}
+ingredients:
+  - 3 tbsp Greek yoghurt
+  - 1 tbsp mint sauce (jarred)
+  - 2-3 tbsp mild mango chutney, sauce only
+  - 1 tbsp lime juice
+  - a few drops liquid food colouring
+  - water
+  - 1 pinch ground red chilli (optional)
+steps:
+  - [1, 4, "mix"]
+  - [1, 5, "stir until even"]
+  - [1, 6, "thin to taste"]
+  - [1, 7, "stir in"]
+{{< /recipe-flow >}}

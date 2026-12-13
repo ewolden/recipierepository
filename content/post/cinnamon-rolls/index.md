@@ -3,99 +3,178 @@ author = "Eivind Halmøy Wolden"
 title = "Cinnamon Rolls"
 technical_title = "cinnamon-rolls"
 date = "2026-01-06"
-description = "Soft, airy cinnamon rolls made with tangzhong and a creamy bake bath."
+description = "Soft, airy cinnamon rolls made with tangzhong, baked in a cream bath and topped with cream cheese icing."
 tags = [
-  "baking",
-  "bread",
-  "dessert",
-  "cinnamon-rolls",
-  "yeasted-dough",
-  "brunch"
+    "cinnamon",
+    "cinnamon-rolls",
+    "yeasted-dough",
+    "tangzhong",
+    "brunch",
+    "baking",
 ]
 categories = [
-  "Baking",
-  "Dessert"
+    "Baking",
+    "Dessert",
 ]
 image = "image.jpg"
-prepTime = "35 minutes (plus 10 minutes to activate yeast)"
-cookTime = "20–26 minutes"
+prepTime = "45 minutes"
+cookTime = "20-26 minutes"
 chillTime = ""
-restTime = "1 hour 45 minutes–2 hours 45 minutes rising time plus 10–15 minutes cooling"
-recipeYield = "About 12 rolls"
+restTime = "2-3 hours"
+recipeYield = "12 rolls"
 ingredients = [
-  "active dry yeast",
-  "bread flour",
-  "brown sugar",
-  "butter",
-  "cinnamon",
-  "cream cheese",
-  "egg",
-  "granulated sugar",
-  "heavy cream",
-  "milk",
-  "powdered sugar",
-  "salt",
-  "vanilla"
+    "active dry yeast",
+    "bread flour",
+    "brown sugar",
+    "butter",
+    "cinnamon",
+    "cream cheese",
+    "egg",
+    "granulated sugar",
+    "heavy cream",
+    "milk",
+    "powdered sugar",
+    "salt",
+    "vanilla extract",
 ]
 +++
 
 ## Cinnamon Rolls
 
-### Ingredients for Cinnamon Rolls
+### Ingredients for tangzhong
 
 Ingredient | Quantity | How
 ---|---|---
-Bread flour | 500 g | divided
-Milk, whole | 300 ml | divided
-Granulated sugar | 60 g | 
-Salt, fine | 5 g | 
-Active dry yeast | 7 g | dissolve in 38–40°C milk
-Egg, large | 1 (50–55 g) | 
-Butter | 200 g | divided, very soft
-Brown sugar | 150 g | 
-Cinnamon | 2 tbsp | 
+Bread flour | 25 g |
+Whole milk | 125 ml |
+
+### Method for tangzhong
+
+#### Step 1 – Make the tangzhong
+In a small pot, whisk **25 g bread flour** with **125 ml whole milk** until smooth. Cook over medium heat, whisking, until thick like mashed potatoes. Transfer to a bowl and cool to room temperature.
+
+### Ingredients for dough
+
+Ingredient | Quantity | How
+---|---|---
+Whole milk | 170 ml | divided, plus extra if needed
+Active dry yeast | 7 g |
+Granulated sugar | 60 g | divided
+Bread flour | 475 g |
+Salt | 10 g |
+Egg | 1 large (50-55 g) | at room temperature
+Butter | 60 g | very soft
+
+### Method for dough
+
+#### Step 2 – Activate the yeast
+Warm **100 ml whole milk** to 38-40°C. Stir in **7 g active dry yeast** and **1 pinch granulated sugar**. Rest for 10 minutes until foamy.
+
+#### Step 3 – Mix the dough
+In the bowl of a stand mixer, combine **475 g bread flour**, the rest of the **60 g granulated sugar** and **10 g salt**. Add the cooled tangzhong, the yeast mixture, **1 large egg** and most of the remaining **70 ml whole milk**. Mix with the dough hook on low speed for 2-3 minutes until shaggy.
+
+#### Step 4 – Knead and add butter
+Knead on medium-low speed for 6-8 minutes until the dough starts to look smooth. Add **60 g very soft butter** in 3-4 additions while mixing. Knead for another 8-10 minutes until very elastic and the dough passes the windowpane test. If the dough feels stiff, add the rest of the **70 ml whole milk**, or a little extra, 1 tbsp at a time until soft and slightly tacky. Stop when the dough clears the sides of the bowl but still sticks lightly to the bottom.
+
+#### Step 5 – First rise
+Shape the dough into a ball and place it in a lightly greased bowl. Cover and let rise at warm room temperature until doubled and puffy, 60-90 minutes. Optionally, do one gentle stretch and fold with wet hands after 30 minutes.
+
+### Ingredients for filling
+
+Ingredient | Quantity | How
+---|---|---
+Bread flour | as needed | for dusting
+Brown sugar | 150 g |
+Cinnamon | 2 tbsp |
+Salt | 1/2 tsp |
+Butter | 80 g | very soft
+
+### Method for filling
+
+#### Step 6 – Prepare the filling
+Dust the work surface with **bread flour**. Combine **150 g brown sugar**, **2 tbsp cinnamon** and **1/2 tsp salt** in a bowl.
+
+#### Step 7 – Roll, fill and shape
+Roll the risen dough into a rectangle of about 35x45 cm. Spread **80 g very soft butter** evenly over the dough. Sprinkle the cinnamon sugar evenly over the butter. Roll up tightly from the long side into a log. Cut into 12 equal rolls and place them in a lined 23x33 cm pan, leaving a little space between them.
+
+#### Step 8 – Second rise
+Cover the pan and let the rolls rise at warm room temperature until very puffy and jiggly, 45-75 minutes. When lightly pressed, the dough should slowly spring back.
+
+### Ingredients for bake bath
+
+Ingredient | Quantity | How
+---|---|---
 Heavy cream | 120 ml |
-Cream cheese | 120 g | 
-Powdered sugar | 120–180 g | 
-Vanilla | ½ tsp | 
 
-### Method for Cinnamon Rolls
+### Method for bake bath
 
-### Step 1 - Get ingredients to room temperature
-Ensure you have **200g of butter** at room temperature, and **1 egg** at room temperature.
+#### Step 9 – Bake with cream
+Preheat the oven to 175°C (165°C fan). Just before baking, pour **120 ml heavy cream** evenly around and over the rolls. Bake for 20-26 minutes until lightly golden and the centre of a roll reaches 88-93°C. Do not overbake.
 
-#### Step 2 – Make the tangzhong
-In a small pot, whisk **25 g bread flour** with **125 g whole milk** until smooth. Cook over medium heat, whisking, until thick like mashed potatoes. Transfer to a bowl and cool to room temperature.
+### Ingredients for icing
 
-#### Step 3 – Activate the yeast
-From the dough milk, warm about **100 ml whole milk** to 38–40°C. Stir in **7 g active dry yeast** and a pinch of the **60 g granulated sugar**. Rest 10 minutes until foamy.
+Ingredient | Quantity | How
+---|---|---
+Cream cheese | 120 g | soft
+Butter | 60 g | soft
+Powdered sugar | 120-180 g |
+Whole milk | 1-2 tbsp |
+Vanilla extract | 1/2 tsp |
+Salt | 1 pinch |
 
-#### Step 4 – Mix the dough in the Kenwood
-In the Kenwood bowl, add **475 g bread flour**, remaining **granulated sugar** (from the **60 g** total), and **10 g fine salt**. Add the cooled tangzhong, the yeast mixture, **1 large egg**, and the remaining milk from the **170 g whole milk** (start by adding enough to total **170 g** including what you used to activate the yeast). Using the dough hook on speed 1–2, mix 2–3 minutes until shaggy.
+### Method for icing
 
-#### Step 5 – Knead and add butter
-Increase to speed 2–3 and knead 6–8 minutes until the dough starts to look smooth. Add **60 g very soft unsalted butter** in 3–4 additions while mixing. Continue kneading 8–10 minutes until very elastic and it passes the windowpane test. If dough feels stiff, add extra milk from the **170 g** allowance (or a little more) **1 tbsp at a time** until soft and slightly tacky. Stop when the dough clears the bowl sides but still lightly sticks to the bottom.
+#### Step 10 – Make the icing
+While the rolls bake, beat **120 g soft cream cheese** with **60 g soft butter** until smooth. Gradually add **120-180 g powdered sugar**, then **1-2 tbsp whole milk**, **1/2 tsp vanilla extract** and **1 pinch salt**. Beat until smooth and spreadable.
 
-#### Step 6 – First rise
-Shape the dough into a ball, place in a lightly greased bowl, cover, and let rise at warm room temperature until doubled and puffy, about 60–90 minutes. Optionally do one gentle stretch and fold after 30 minutes, lifting and folding the dough over itself with wet hands.
+#### Step 11 – Finish
+Let the rolls cool in the pan for 10-15 minutes. Spread the icing over the warm rolls.
 
-#### Step 7 – Prepare filling
-In a bowl, combine **150 g brown sugar**, **2 tbsp cinnamon**, and **½ tsp fine salt**. In a separate dish, ensure **80 g very soft unsalted butter** is ready to spread.
+## Notes
 
-#### Step 8 – Roll, fill, and shape
-Lightly flour your work surface. Roll the risen dough into a rectangle about 35 x 45 cm. Spread the surface evenly with **80 g very soft butter**. Sprinkle the cinnamon mixture (from **150 g brown sugar**, **2 tbsp cinnamon**, **½ tsp salt**) evenly over the butter. Roll up tightly from the long side into a log. Cut into 12 equal rolls and place them in a lined or buttered 23 x 33 cm pan, leaving slight space between rolls.
+- Take the butter and egg out of the fridge in advance so they are at room temperature.
+- Instead of the heavy cream, the bake bath can be 100 ml milk mixed with 20 g melted butter.
+- The cream bath and avoiding overbaking keep the rolls soft rather than dense.
+- Serve warm. The rolls are best the day they are baked. Once cool, store covered at room temperature for up to 1 day or in the fridge for up to 3 days. Reheat briefly in a 150°C oven or the microwave until just warm.
 
-#### Step 9 – Second rise
-Cover the pan and let the rolls rise at warm room temperature until very puffy and jiggly, 45–75 minutes. When lightly pressed, the dough should slowly spring back.
+## At a glance
 
-#### Step 10 – Bake with cream
-Heat the oven to 175°C (or 165°C fan). Just before baking, pour **120 ml heavy cream** (or **100 ml milk** mixed with **20 g melted butter**) evenly around and over the risen rolls. Bake 20–26 minutes until lightly golden; the center of a roll should be about 88–93°C. Do not overbake.
-
-#### Step 11 – Make the icing
-While the rolls bake or cool slightly, beat **120 g soft cream cheese** (if using) with **60 g soft unsalted butter** until smooth. Gradually add **120–180 g powdered sugar**, then **1–2 tbsp milk**, **½ tsp vanilla**, and **1 pinch salt**, beating until smooth and spreadable.
-
-#### Step 12 – Finish
-Let the rolls cool 10–15 minutes in the pan, then spread the icing made with **cream cheese**, **butter**, **powdered sugar**, **milk**, **vanilla**, and **salt** over the warm rolls. Serve warm.
-
-## Notes:
-Best the day they are baked. Once cool, store covered at room temperature up to 1 day or refrigerated up to 3 days; reheat briefly in a 150°C oven or microwave until just warm. The cream bath and avoiding overbaking are key to keeping the rolls soft and not dense.
+{{< recipe-flow >}}
+before:
+  - Bring the butter and egg to room temperature
+ingredients:
+  - 25 g bread flour
+  - 125 ml whole milk
+  - 170 ml whole milk, divided
+  - 7 g active dry yeast
+  - 60 g granulated sugar, divided
+  - 475 g bread flour
+  - 10 g salt
+  - 1 large egg
+  - 60 g butter, very soft
+  - bread flour for dusting
+  - 150 g brown sugar
+  - 2 tbsp cinnamon
+  - 1/2 tsp salt
+  - 80 g butter, very soft
+  - 120 ml heavy cream
+  - 120 g cream cheese, soft
+  - 60 g butter, soft
+  - 120-180 g powdered sugar
+  - 1-2 tbsp whole milk
+  - 1/2 tsp vanilla extract
+  - 1 pinch salt
+steps:
+  - [1, 2, "cook, cool"]
+  - [3, 5, "activate 10 min"]
+  - [1, 8, "mix, knead"]
+  - [1, 9, "knead in, rise 60-90 min"]
+  - [11, 13, "mix"]
+  - [1, 14, "fill, roll, cut"]
+  - [1, 14, "rise 45-75 min"]
+  - [1, 15, "bake 175°C, 20-26 min"]
+  - [16, 21, "beat"]
+  - [1, 21, "cool, ice"]
+after:
+  - Serve warm
+{{< /recipe-flow >}}
